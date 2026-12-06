@@ -1,9 +1,9 @@
 # Chile Legal AI
 
-Planned source-grounded legal research assistant focused on Chilean employment law. No retrieval pipeline implemented yet.
+Prototype legal research assistant focused on Chilean employment law. Includes fictional-text retrieval and a non-live PJUD official-portal navigation scaffold; an authorized live PJUD data integration has not yet been established.
 
 ## Status
-Work in progress — initial repository scaffold.
+Work in progress — API prototype and safe PJUD consultation navigation implemented; no live PJUD access.
 
 ## Structure
 - `data/`
@@ -46,3 +46,20 @@ docker run --rm -p 127.0.0.1:8000:8000 portfolio-api
 ```
 
 Prototype only. Tests and container build have not yet been executed. Do not expose publicly without security review.
+
+## PJUD case consultation integration (scaffold)
+
+The repository now offers safe navigation endpoints for **official Chilean Judiciary portals**. These routes **do not retrieve live case data** or rely on undocumented PJUD services.
+
+- `GET /cases/lookup?rit=T-123-2026&court=Tribunal%20Laboral` — validates the RIT format and returns the official case consultation portal; does **not** confirm that a case exists.
+- `GET /cases/jurisprudence` — returns the official jurisprudence search entry point.
+- Technical access and privacy plan: [docs/PJUD_INTEGRATION.md](docs/PJUD_INTEGRATION.md).
+- Tests: [tests/test_pjud.py](tests/test_pjud.py).
+
+```bash
+pip install -r requirements-api.txt
+python -m uvicorn api.main:app --reload
+python -m pytest tests
+```
+
+**Next milestone:** choose an officially supported or contractually authorized read-only data provider, then implement verified case queries and document ingestion with source traceability. Do not commit real case files, private client information or credentials.
