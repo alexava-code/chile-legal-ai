@@ -1,0 +1,7 @@
+# Proposed dependencies; not yet validated.
+httpx
+beautifulsoup4
+sentence-transformers
+faiss-cpu
+streamlit
+pytest
