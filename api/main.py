@@ -20,3 +20,7 @@ def health():
 def search(query: Query):
     scores = cosine_similarity(vectorizer.transform([query.question]), matrix)[0]
     return {"matches": [{"text": DOCS[i], "score": float(scores[i])} for i in scores.argsort()[::-1][:query.k] if scores[i] > 0], "demo_only": True, "notice": "Fictional corpus; not legal advice."}
+
+
+from api.pjud import router as pjud_router
+app.include_router(pjud_router)
