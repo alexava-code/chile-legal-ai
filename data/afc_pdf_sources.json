@@ -1,0 +1,32 @@
+[
+  {
+    "rol": "134204-2020",
+    "tribunal": "Corte Suprema",
+    "source_url": "https://www.pjud.cl/prensa-y-comunicaciones/docs/download/10539",
+    "status": "primary_text_verified"
+  },
+  {
+    "rol": "10600-2023",
+    "tribunal": "Corte Suprema",
+    "source_url": "https://www.diarioconstitucional.cl/wp-content/uploads/2023/11/2.1.-CS-ROL-No10.600-2023.pdf",
+    "status": "primary_text_verified_third_party_copy"
+  },
+  {
+    "rol": "52008-2026",
+    "tribunal": "Corte Suprema",
+    "source_url": "https://www.pjud.cl/prensa-y-comunicaciones/getRulingNew/80700",
+    "status": "official_link_pdf_unverified"
+  },
+  {
+    "rol": "3007-2025",
+    "tribunal": "Corte de Apelaciones de Santiago",
+    "source_url": "https://www.pjud.cl/prensa-y-comunicaciones/getRulingNew/79513",
+    "status": "official_link_pdf_unverified"
+  },
+  {
+    "rol": "M-6121-2024",
+    "tribunal": "Segundo Juzgado de Letras del Trabajo de Santiago",
+    "source_url": "https://www.pjud.cl/prensa-y-comunicaciones/getRulingNew/79514",
+    "status": "official_link_pdf_unverified"
+  }
+]
