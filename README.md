@@ -63,3 +63,22 @@ python -m pytest tests
 ```
 
 **Next milestone:** choose an officially supported or contractually authorized read-only data provider, then implement verified case queries and document ingestion with source traceability. Do not commit real case files, private client information or credentials.
+
+## Engineering learning program
+
+This project doubles as a hands-on software, data and AI engineering portfolio. The following materials describe planned work, not completed competencies:
+
+- [12-week roadmap and 84 daily tasks](ROADMAP.md)
+- [Educational architecture and Azure/AWS alternatives](docs/ARCHITECTURE_OVERVIEW.md)
+- [Lab 01: local environment diagnostics](docs/learning/LAB_01.md)
+- [Learning log and CV evidence template](docs/learning/LOG_TEMPLATE.md)
+- [AFC research prototype notes](docs/AFC_RAG.md)
+- [Document download constraints](docs/AFC_DOWNLOAD.md)
+
+### Technology roadmap (not implemented unless explicitly stated above)
+
+Python, Git, SQL/PostgreSQL, incremental ETL, Docker, BGE-M3, Qdrant, hybrid retrieval, local LLM inference, RAG, testing, security, CI/CD, Azure and AWS fundamentals. Prefer local development, measure before scaling, and document trade-offs. No paid infrastructure or scheduled harvesting has been enabled.
+
+### Public portfolio boundary
+
+This repository is public at the time of writing. Keep production implementation, confidential documents, credentials, trained proprietary weights and sensitive operational details in a separate private environment. Source access and reuse must be authorized. Demonstrate skills with synthetic fixtures and reproducible tests; never claim planned features as delivered.
